@@ -1,0 +1,5 @@
+
+link to the running app: https://exercises-docker-basics-i3vr.onrender.com/
+
+I deployed the 1_08 exercise Dockerfile. I created a new webservice through Render by using their free tier hosting. I had to link my github and choose the repository I wanted to deploy. I needed to specify the server, I chose Frankfurt central europe, and had to also specify the root directory where the dockerfile was. Overall it was quite quick and easy to deploy such a light weight product which surprised me. 
+
